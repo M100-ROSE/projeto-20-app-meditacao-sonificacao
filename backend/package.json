@@ -1,0 +1,20 @@
+{
+  "name": "meditacao-sonificacao-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API backend mock da plataforma de meditação guiada com áudio",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
